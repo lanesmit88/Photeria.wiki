@@ -28,3 +28,4 @@
 ### 2. Hashtags
   * User can put a hashtag in the caption of a post
   * User can view all of the posts with a specific tag 
+### 3. Notifications
